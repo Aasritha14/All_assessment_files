@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\all Assignment\\MVC_Contact_Asgn\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|c:\\all assignment\\mvc_contact_asgn\\mvc_contact_asgn\\views\\contacts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|solutionrelative:mvc_contact_asgn\\views\\contacts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|c:\\all assignment\\mvc_contact_asgn\\mvc_contact_asgn\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|solutionrelative:mvc_contact_asgn\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|c:\\all assignment\\mvc_contact_asgn\\mvc_contact_asgn\\views\\contacts\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|solutionrelative:mvc_contact_asgn\\views\\contacts\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|c:\\all assignment\\mvc_contact_asgn\\mvc_contact_asgn\\views\\contacts\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|solutionrelative:mvc_contact_asgn\\views\\contacts\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|c:\\all assignment\\mvc_contact_asgn\\mvc_contact_asgn\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|solutionrelative:mvc_contact_asgn\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|c:\\all assignment\\mvc_contact_asgn\\mvc_contact_asgn\\migrations\\202601080912000_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|solutionrelative:mvc_contact_asgn\\migrations\\202601080912000_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|c:\\all assignment\\mvc_contact_asgn\\mvc_contact_asgn\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|solutionrelative:mvc_contact_asgn\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|c:\\all assignment\\mvc_contact_asgn\\mvc_contact_asgn\\models\\contactcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|solutionrelative:mvc_contact_asgn\\models\\contactcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|c:\\all assignment\\mvc_contact_asgn\\mvc_contact_asgn\\repository\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|solutionrelative:mvc_contact_asgn\\repository\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|c:\\all assignment\\mvc_contact_asgn\\mvc_contact_asgn\\repository\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|solutionrelative:mvc_contact_asgn\\repository\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|c:\\all assignment\\mvc_contact_asgn\\mvc_contact_asgn\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43E9B2B-D627-456D-A9EF-C341697D469C}|MVC_Contact_Asgn\\MVC_Contact_Asgn.csproj|solutionrelative:mvc_contact_asgn\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Views\\Contacts\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_Contact_Asgn\\Views\\Contacts\\Index.cshtml",
+              "ToolTip": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Views\\Contacts\\Index.cshtml",
+              "RelativeToolTip": "MVC_Contact_Asgn\\Views\\Contacts\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T09:15:33.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Views\\Contacts\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MVC_Contact_Asgn\\Views\\Contacts\\Delete.cshtml",
+              "ToolTip": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Views\\Contacts\\Delete.cshtml",
+              "RelativeToolTip": "MVC_Contact_Asgn\\Views\\Contacts\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T09:14:00.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Views\\Contacts\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVC_Contact_Asgn\\Views\\Contacts\\Create.cshtml",
+              "ToolTip": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Views\\Contacts\\Create.cshtml",
+              "RelativeToolTip": "MVC_Contact_Asgn\\Views\\Contacts\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T09:13:37.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "202601080912000_InitialCreate.cs",
+              "DocumentMoniker": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Migrations\\202601080912000_InitialCreate.cs",
+              "RelativeDocumentMoniker": "MVC_Contact_Asgn\\Migrations\\202601080912000_InitialCreate.cs",
+              "ToolTip": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Migrations\\202601080912000_InitialCreate.cs",
+              "RelativeToolTip": "MVC_Contact_Asgn\\Migrations\\202601080912000_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T09:12:02.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "MVC_Contact_Asgn\\Migrations\\Configuration.cs",
+              "ToolTip": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "MVC_Contact_Asgn\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T09:11:37.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Web.config",
+              "RelativeDocumentMoniker": "MVC_Contact_Asgn\\Web.config",
+              "ToolTip": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Web.config",
+              "RelativeToolTip": "MVC_Contact_Asgn\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-08T09:09:55.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "MVC_Contact_Asgn\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "MVC_Contact_Asgn\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA2wBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T09:08:12.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ContactRepository.cs",
+              "DocumentMoniker": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Repository\\ContactRepository.cs",
+              "RelativeDocumentMoniker": "MVC_Contact_Asgn\\Repository\\ContactRepository.cs",
+              "ToolTip": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Repository\\ContactRepository.cs",
+              "RelativeToolTip": "MVC_Contact_Asgn\\Repository\\ContactRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T09:04:49.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IContactRepository.cs",
+              "DocumentMoniker": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Repository\\IContactRepository.cs",
+              "RelativeDocumentMoniker": "MVC_Contact_Asgn\\Repository\\IContactRepository.cs",
+              "ToolTip": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Repository\\IContactRepository.cs",
+              "RelativeToolTip": "MVC_Contact_Asgn\\Repository\\IContactRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T09:03:43.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ContactContext.cs",
+              "DocumentMoniker": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Models\\ContactContext.cs",
+              "RelativeDocumentMoniker": "MVC_Contact_Asgn\\Models\\ContactContext.cs",
+              "ToolTip": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Models\\ContactContext.cs",
+              "RelativeToolTip": "MVC_Contact_Asgn\\Models\\ContactContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:58:11.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Models\\Contact.cs",
+              "RelativeDocumentMoniker": "MVC_Contact_Asgn\\Models\\Contact.cs",
+              "ToolTip": "C:\\all Assignment\\MVC_Contact_Asgn\\MVC_Contact_Asgn\\Models\\Contact.cs",
+              "RelativeToolTip": "MVC_Contact_Asgn\\Models\\Contact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:57:58.524Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
