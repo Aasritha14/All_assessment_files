@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Append a <p> element with a text message when an <input> field is changed. -->
+        <title>Input Change Event</title>
+    </head>
+<body>
+   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    </head>
+    <body>
+      <h2>Type something below</h2>
+      <input type="text" id="myInput" placeholder="Type here...">
+     
+      <script>
+        $(document).ready(function() {
+          $('#myInput').on('change', function() {
+            $('body').append('<p>Input field is Changed!</p>');
+          });
+        });
+      </script>
+    </body>
+    </html>

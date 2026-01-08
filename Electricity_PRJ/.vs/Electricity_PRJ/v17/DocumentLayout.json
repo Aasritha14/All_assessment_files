@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|c:\\users\\aasrithar\\onedrive - infinite computer solutions (india) limited\\desktop\\assignm\\electricity_prj\\electricity_prj\\viewnlastbills.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|solutionrelative:electricity_prj\\viewnlastbills.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\electricity_prj\\viewnlastbills.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|solutionrelative:electricity_prj\\viewnlastbills.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\electricity_prj\\loginform.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|solutionrelative:electricity_prj\\loginform.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\electricity_prj\\loginform.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|solutionrelative:electricity_prj\\loginform.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\electricity_prj\\billvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|solutionrelative:electricity_prj\\billvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\electricity_prj\\billingform.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|solutionrelative:electricity_prj\\billingform.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\electricity_prj\\electricitybill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|solutionrelative:electricity_prj\\electricitybill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\electricity_prj\\electricityboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|solutionrelative:electricity_prj\\electricityboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\electricity_prj\\dbhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|solutionrelative:electricity_prj\\dbhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\electricity_prj\\billingform.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|solutionrelative:electricity_prj\\billingform.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\electricity_prj\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5C8D51E0-6B90-4D1A-B08E-C90D4CFFB4A7}|Electricity_PRJ\\Electricity_PRJ.csproj|solutionrelative:electricity_prj\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BillValidator.cs",
+              "DocumentMoniker": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\BillValidator.cs",
+              "RelativeDocumentMoniker": "Electricity_PRJ\\BillValidator.cs",
+              "ToolTip": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\BillValidator.cs",
+              "RelativeToolTip": "Electricity_PRJ\\BillValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T13:17:35.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\LoginForm.aspx.cs",
+              "RelativeDocumentMoniker": "Electricity_PRJ\\LoginForm.aspx.cs",
+              "ToolTip": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\LoginForm.aspx.cs",
+              "RelativeToolTip": "Electricity_PRJ\\LoginForm.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAzwCkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:22:26.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginForm.aspx",
+              "DocumentMoniker": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\LoginForm.aspx",
+              "RelativeDocumentMoniker": "Electricity_PRJ\\LoginForm.aspx",
+              "ToolTip": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\LoginForm.aspx",
+              "RelativeToolTip": "Electricity_PRJ\\LoginForm.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-28T10:19:31.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ViewNlastBills.aspx",
+              "DocumentMoniker": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\ViewNlastBills.aspx",
+              "RelativeDocumentMoniker": "Electricity_PRJ\\ViewNlastBills.aspx",
+              "ToolTip": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\ViewNlastBills.aspx",
+              "RelativeToolTip": "Electricity_PRJ\\ViewNlastBills.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-28T12:21:12.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ViewNlastBills.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\ViewNlastBills.aspx.cs",
+              "RelativeDocumentMoniker": "Electricity_PRJ\\ViewNlastBills.aspx.cs",
+              "ToolTip": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\ViewNlastBills.aspx.cs",
+              "RelativeToolTip": "Electricity_PRJ\\ViewNlastBills.aspx.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAgwH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:12:46.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ElectricityBill.cs",
+              "DocumentMoniker": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\ElectricityBill.cs",
+              "RelativeDocumentMoniker": "Electricity_PRJ\\ElectricityBill.cs",
+              "ToolTip": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\ElectricityBill.cs",
+              "RelativeToolTip": "Electricity_PRJ\\ElectricityBill.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T13:14:57.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BillingForm.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\BillingForm.aspx.cs",
+              "RelativeDocumentMoniker": "Electricity_PRJ\\BillingForm.aspx.cs",
+              "ToolTip": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\BillingForm.aspx.cs",
+              "RelativeToolTip": "Electricity_PRJ\\BillingForm.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T12:28:46.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ElectricityBoard.cs",
+              "DocumentMoniker": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\ElectricityBoard.cs",
+              "RelativeDocumentMoniker": "Electricity_PRJ\\ElectricityBoard.cs",
+              "ToolTip": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\ElectricityBoard.cs",
+              "RelativeToolTip": "Electricity_PRJ\\ElectricityBoard.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T13:17:53.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DBHandler.cs",
+              "DocumentMoniker": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\DBHandler.cs",
+              "RelativeDocumentMoniker": "Electricity_PRJ\\DBHandler.cs",
+              "ToolTip": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\DBHandler.cs",
+              "RelativeToolTip": "Electricity_PRJ\\DBHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T13:18:06.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BillingForm.aspx",
+              "DocumentMoniker": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\BillingForm.aspx",
+              "RelativeDocumentMoniker": "Electricity_PRJ\\BillingForm.aspx",
+              "ToolTip": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\BillingForm.aspx",
+              "RelativeToolTip": "Electricity_PRJ\\BillingForm.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-28T12:18:33.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\Web.config",
+              "RelativeDocumentMoniker": "Electricity_PRJ\\Web.config",
+              "ToolTip": "C:\\Users\\aasrithar\\OneDrive - Infinite Computer Solutions (India) Limited\\Desktop\\Assignm\\Electricity_PRJ\\Electricity_PRJ\\Web.config",
+              "RelativeToolTip": "Electricity_PRJ\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-28T13:31:59.935Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

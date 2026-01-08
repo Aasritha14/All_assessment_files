@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Write a jQuery Code to get a single element from a selection. 
+Sample: 
+<body> 
+<ui> 
+<li>CSHARP</li> 
+<li>SQL</li> 
+<li>ADO</li> 
+</body> -->
+    <title>Single Element</title>
+    
+<Style>
+    ul li {
+      padding: 10px;
+      border: 5px solid teal;
+      margin: 8px;
+      width: 200px;
+      text-align: center;
+    }
+  </Style>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js">
+    </script>
+</head>
+<body>
+<ul>
+    <li>CSHARP</li>
+    <li>SQL</li>
+    <li>ADO</li>
+</ul>
+
+<script>
+    $(document).ready(function() {
+
+        var items = $("li");
+        var firstItem = items.eq(0);
+        console.log(firstItem.text());
+        alert(firstItem.text()); 
+    });
+</script>
+
+</body>
+</html>
