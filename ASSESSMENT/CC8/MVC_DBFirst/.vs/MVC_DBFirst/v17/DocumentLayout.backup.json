@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_DBFirst\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87A50499-B00F-4A6D-AE30-4ADB8BD21E52}|MVC_DBFirst\\MVC_DBFirst.csproj|c:\\all assignment\\assessment\\cc8\\mvc_dbfirst\\mvc_dbfirst\\controllers\\customerordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87A50499-B00F-4A6D-AE30-4ADB8BD21E52}|MVC_DBFirst\\MVC_DBFirst.csproj|solutionrelative:mvc_dbfirst\\controllers\\customerordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87A50499-B00F-4A6D-AE30-4ADB8BD21E52}|MVC_DBFirst\\MVC_DBFirst.csproj|c:\\all assignment\\assessment\\cc8\\mvc_dbfirst\\mvc_dbfirst\\views\\customerorder\\customersingermany.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87A50499-B00F-4A6D-AE30-4ADB8BD21E52}|MVC_DBFirst\\MVC_DBFirst.csproj|solutionrelative:mvc_dbfirst\\views\\customerorder\\customersingermany.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87A50499-B00F-4A6D-AE30-4ADB8BD21E52}|MVC_DBFirst\\MVC_DBFirst.csproj|c:\\all assignment\\assessment\\cc8\\mvc_dbfirst\\mvc_dbfirst\\views\\customerorder\\customerbyorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87A50499-B00F-4A6D-AE30-4ADB8BD21E52}|MVC_DBFirst\\MVC_DBFirst.csproj|solutionrelative:mvc_dbfirst\\views\\customerorder\\customerbyorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87A50499-B00F-4A6D-AE30-4ADB8BD21E52}|MVC_DBFirst\\MVC_DBFirst.csproj|c:\\all assignment\\assessment\\cc8\\mvc_dbfirst\\mvc_dbfirst\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{87A50499-B00F-4A6D-AE30-4ADB8BD21E52}|MVC_DBFirst\\MVC_DBFirst.csproj|solutionrelative:mvc_dbfirst\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerByOrder.cshtml",
+              "DocumentMoniker": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_DBFirst\\MVC_DBFirst\\Views\\CustomerOrder\\CustomerByOrder.cshtml",
+              "RelativeDocumentMoniker": "MVC_DBFirst\\Views\\CustomerOrder\\CustomerByOrder.cshtml",
+              "ToolTip": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_DBFirst\\MVC_DBFirst\\Views\\CustomerOrder\\CustomerByOrder.cshtml",
+              "RelativeToolTip": "MVC_DBFirst\\Views\\CustomerOrder\\CustomerByOrder.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-13T04:41:55.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomersInGermany.cshtml",
+              "DocumentMoniker": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_DBFirst\\MVC_DBFirst\\Views\\CustomerOrder\\CustomersInGermany.cshtml",
+              "RelativeDocumentMoniker": "MVC_DBFirst\\Views\\CustomerOrder\\CustomersInGermany.cshtml",
+              "ToolTip": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_DBFirst\\MVC_DBFirst\\Views\\CustomerOrder\\CustomersInGermany.cshtml",
+              "RelativeToolTip": "MVC_DBFirst\\Views\\CustomerOrder\\CustomersInGermany.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-13T04:34:33.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerOrderController.cs",
+              "DocumentMoniker": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_DBFirst\\MVC_DBFirst\\Controllers\\CustomerOrderController.cs",
+              "RelativeDocumentMoniker": "MVC_DBFirst\\Controllers\\CustomerOrderController.cs",
+              "ToolTip": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_DBFirst\\MVC_DBFirst\\Controllers\\CustomerOrderController.cs",
+              "RelativeToolTip": "MVC_DBFirst\\Controllers\\CustomerOrderController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T04:28:54.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_DBFirst\\MVC_DBFirst\\Model1.edmx",
+              "RelativeDocumentMoniker": "MVC_DBFirst\\Model1.edmx",
+              "ToolTip": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_DBFirst\\MVC_DBFirst\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "MVC_DBFirst\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-01-13T04:26:52.76Z",
+              "EditorCaption": " [Diagram1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

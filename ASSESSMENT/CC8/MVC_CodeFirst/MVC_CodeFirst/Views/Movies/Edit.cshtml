@@ -1,0 +1,34 @@
+﻿@model MVC_CodeFirst.Models.Movies
+
+@{
+    ViewBag.Title = "Edit";
+}
+
+<h2>Edit</h2>
+
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(m => m.Mid)
+
+    <p>
+        <label>Movie Name</label><br />
+        @Html.TextBoxFor(m => m.Moviename)
+    </p>
+
+    <p>
+        <label>Director Name</label><br />
+        @Html.TextBoxFor(m => m.DirectorName)
+    </p>
+
+    <p>
+        <label>Date of Release</label><br />
+        @Html.TextBoxFor(m => m.DateofRelease, "{0:yyyy-MM-dd}", new { type = "date" })
+    </p>
+
+    <button type="submit">Update</button>
+}
+
+<p>@Html.ActionLink("Back to List", "Index")</p>
+
