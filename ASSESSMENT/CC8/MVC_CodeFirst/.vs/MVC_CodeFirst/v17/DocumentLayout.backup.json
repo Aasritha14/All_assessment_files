@@ -3,35 +3,35 @@
   "WorkspaceRootPath": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|c:\\all assignment\\assessment\\cc8\\mvc_codefirst\\mvc_codefirst\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|solutionrelative:mvc_codefirst\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|c:\\all assignment\\assessment\\cc8\\mvc_codefirst\\mvc_codefirst\\views\\movies\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|solutionrelative:mvc_codefirst\\views\\movies\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\mvc_codefirst\\views\\movies\\listbydirector.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|solutionrelative:mvc_codefirst\\views\\movies\\listbydirector.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|c:\\all assignment\\assessment\\cc8\\mvc_codefirst\\mvc_codefirst\\views\\movies\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|solutionrelative:mvc_codefirst\\views\\movies\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|c:\\all assignment\\assessment\\cc8\\mvc_codefirst\\mvc_codefirst\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|solutionrelative:mvc_codefirst\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\mvc_codefirst\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|solutionrelative:mvc_codefirst\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|c:\\all assignment\\assessment\\cc8\\mvc_codefirst\\mvc_codefirst\\views\\movies\\listbydirector.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|solutionrelative:mvc_codefirst\\views\\movies\\listbydirector.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|c:\\all assignment\\assessment\\cc8\\mvc_codefirst\\mvc_codefirst\\views\\movies\\listbyyear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\mvc_codefirst\\views\\movies\\listbyyear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|solutionrelative:mvc_codefirst\\views\\movies\\listbyyear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|c:\\all assignment\\assessment\\cc8\\mvc_codefirst\\mvc_codefirst\\views\\movies\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\mvc_codefirst\\views\\movies\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|solutionrelative:mvc_codefirst\\views\\movies\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\mvc_codefirst\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|solutionrelative:mvc_codefirst\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\mvc_codefirst\\views\\movies\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|solutionrelative:mvc_codefirst\\views\\movies\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|c:\\all assignment\\assessment\\cc8\\mvc_codefirst\\mvc_codefirst\\models\\movies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\mvc_codefirst\\models\\movies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1EDE3BB6-FA00-45F6-9AB2-52E6C0653095}|MVC_CodeFirst\\MVC_CodeFirst.csproj|solutionrelative:mvc_codefirst\\models\\movies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -42,33 +42,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "ListByDirector.cshtml",
               "DocumentMoniker": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\MVC_CodeFirst\\Views\\Movies\\ListByDirector.cshtml",
               "RelativeDocumentMoniker": "MVC_CodeFirst\\Views\\Movies\\ListByDirector.cshtml",
               "ToolTip": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\MVC_CodeFirst\\Views\\Movies\\ListByDirector.cshtml",
               "RelativeToolTip": "MVC_CodeFirst\\Views\\Movies\\ListByDirector.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwC0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-13T05:52:56.476Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 3,
               "Title": "ListByYear.cshtml",
               "DocumentMoniker": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\MVC_CodeFirst\\Views\\Movies\\ListByYear.cshtml",
               "RelativeDocumentMoniker": "MVC_CodeFirst\\Views\\Movies\\ListByYear.cshtml",
               "ToolTip": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\MVC_CodeFirst\\Views\\Movies\\ListByYear.cshtml",
               "RelativeToolTip": "MVC_CodeFirst\\Views\\Movies\\ListByYear.cshtml",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswBkAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-13T05:47:39.924Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T05:47:39.924Z"
             },
             {
               "$type": "Document",
@@ -80,12 +79,11 @@
               "RelativeToolTip": "MVC_CodeFirst\\Views\\Movies\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-13T05:40:25.705Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T05:40:25.705Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\MVC_CodeFirst\\Views\\Movies\\Index.cshtml",
               "RelativeDocumentMoniker": "MVC_CodeFirst\\Views\\Movies\\Index.cshtml",
@@ -93,25 +91,24 @@
               "RelativeToolTip": "MVC_CodeFirst\\Views\\Movies\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-13T05:39:20.728Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T05:39:20.728Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\MVC_CodeFirst\\Views\\Movies\\Edit.cshtml",
               "RelativeDocumentMoniker": "MVC_CodeFirst\\Views\\Movies\\Edit.cshtml",
               "ToolTip": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\MVC_CodeFirst\\Views\\Movies\\Edit.cshtml",
               "RelativeToolTip": "MVC_CodeFirst\\Views\\Movies\\Edit.cshtml",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-13T05:33:04.302Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\MVC_CodeFirst\\Views\\Movies\\Create.cshtml",
               "RelativeDocumentMoniker": "MVC_CodeFirst\\Views\\Movies\\Create.cshtml",
@@ -119,21 +116,19 @@
               "RelativeToolTip": "MVC_CodeFirst\\Views\\Movies\\Create.cshtml",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-13T05:32:43.655Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T05:32:43.655Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "MoviesController.cs",
               "DocumentMoniker": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\MVC_CodeFirst\\Controllers\\MoviesController.cs",
               "RelativeDocumentMoniker": "MVC_CodeFirst\\Controllers\\MoviesController.cs",
               "ToolTip": "C:\\all Assignment\\ASSESSMENT\\CC8\\MVC_CodeFirst\\MVC_CodeFirst\\Controllers\\MoviesController.cs",
               "RelativeToolTip": "MVC_CodeFirst\\Controllers\\MoviesController.cs",
-              "ViewState": "AgIAADMAAAAAAAAAAAAAAEUAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwD4AAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T05:16:22.621Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T05:16:22.621Z"
             },
             {
               "$type": "Document",
@@ -145,8 +140,7 @@
               "RelativeToolTip": "MVC_CodeFirst\\Models\\Movies.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T05:04:36.503Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T05:04:36.503Z"
             }
           ]
         }

@@ -1,0 +1,42 @@
+﻿
+@model IEnumerable<WebApi_.Models.OrderDTO>
+
+@{
+    ViewBag.Title = "Orders of Steven Buchanan (EmployeeID = 5)";
+}
+
+
+
+<h2>@ViewBag.Title</h2>
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger">@ViewBag.Error</div>
+}
+else
+{
+    <table class="table table-striped table-bordered">
+        <thead>
+            <tr>
+                <th>OrderID</th>
+                <th>CustomerID</th>
+                <th>OrderDate</th>
+                <th>ShipCity</th>
+                <th>ShipCountry</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var o in Model)
+            {
+                <tr>
+                    <td>@o.OrderID</td>
+                    <td>@o.CustomerID</td>
+                    <td>@(o.OrderDate?.ToString("yyyy-MM-dd") ?? "-")</td>
+                    <td>@o.ShipCity</td>
+                    <td>@o.ShipCountry</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
